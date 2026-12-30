@@ -1,0 +1,10 @@
+{
+  "id": "red-core",
+  "name": "Red Core",
+  "description": "Preto e vermelho",
+  "accent": "#FF3B4E",
+  "background": "#0A0506",
+  "surface": "#1F0E11",
+  "mode": "dark",
+  "order": 2
+}

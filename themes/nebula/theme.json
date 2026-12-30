@@ -1,0 +1,10 @@
+{
+  "id": "nebula",
+  "name": "Nebula",
+  "description": "Preto e roxo",
+  "accent": "#A970FF",
+  "background": "#08050F",
+  "surface": "#1A1030",
+  "mode": "dark",
+  "order": 3
+}

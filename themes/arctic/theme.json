@@ -1,0 +1,10 @@
+{
+  "id": "arctic",
+  "name": "Arctic",
+  "description": "Branco e azul",
+  "accent": "#1677FF",
+  "background": "#EAF2FB",
+  "surface": "#FFFFFF",
+  "mode": "light",
+  "order": 5
+}

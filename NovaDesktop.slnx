@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="src/Nova.Core/Nova.Core.csproj" />
+  <Project Path="src/Nova.App/Nova.App.csproj" />
+  <Project Path="tests/Nova.Core.Tests/Nova.Core.Tests.csproj" />
+</Solution>

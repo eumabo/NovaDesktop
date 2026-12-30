@@ -1,0 +1,10 @@
+{
+  "id": "stealth",
+  "name": "Stealth",
+  "description": "Preto e cinza",
+  "accent": "#7A828C",
+  "background": "#060606",
+  "surface": "#16181A",
+  "mode": "dark",
+  "order": 6
+}

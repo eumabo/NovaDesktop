@@ -1,0 +1,10 @@
+{
+  "id": "phantom",
+  "name": "Phantom",
+  "description": "Preto e prata",
+  "accent": "#C9D1D9",
+  "background": "#08090A",
+  "surface": "#1B1E22",
+  "mode": "dark",
+  "order": 4
+}

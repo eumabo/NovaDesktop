@@ -1,0 +1,10 @@
+{
+  "id": "alienware",
+  "name": "Alienware",
+  "description": "Preto e azul gelo",
+  "accent": "#7FE7FF",
+  "background": "#05080C",
+  "surface": "#101A24",
+  "mode": "dark",
+  "order": 1
+}
