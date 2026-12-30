@@ -1,0 +1,44 @@
+
+name: Build NOVA Desktop
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  build:
+    runs-on: windows-latest
+
+    steps:
+      - name: Baixar repositório
+        uses: actions/checkout@v4
+
+      - name: Instalar .NET 10
+        uses: actions/setup-dotnet@v4
+        with:
+          dotnet-version: 10.0.x
+
+      - name: Executar testes
+        run: dotnet test tests/Nova.Core.Tests -c Release
+
+      - name: Compilar NOVA Desktop
+        run: dotnet publish src/Nova.App -c Release -r win-x64 --self-contained true -o publish
+
+      - name: Instalar Inno Setup
+        run: choco install innosetup --yes --no-progress
+
+      - name: Gerar instalador
+        shell: pwsh
+        run: |
+          & "${env:ProgramFiles(x86)}\Inno Setup 6\ISCC.exe" installer\nova.iss
+
+      - name: Disponibilizar instalador
+        uses: actions/upload-artifact@v4
+        with:
+          name: NOVA-Desktop-Setup
+          path: dist/NOVA-Desktop-Setup.exe
+          if-no-files-found: error
